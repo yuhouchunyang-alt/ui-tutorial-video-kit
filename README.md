@@ -66,8 +66,10 @@ flowchart LR
 本项目遵循通用 **Agent Skills 规范**（`ui-user-guide-video/SKILL.md`），不绑定特定大模型或商业素材。
 
 - **前置运行环境（渲染视频必需）**：**Node.js ≥ 22.2**，以及 **FFmpeg（需同时包含 `ffmpeg` 与 `ffprobe` 并在系统 `PATH` 中）**。
-- **已实测验证**：Codex（Windows + Node.js 24 + FFmpeg 9 + OpenFilm 0.2.6 实测渲染通过）。
-- **兼容生态（按同一规范接入）**：任何支持读取本地文件与运行终端命令的 Agent（如 **Claude Code、Antigravity、Cursor、WorkBuddy、搭子 DuMate、Trae**，以及接入 DeepSeek 等模型的命令行 Agent）。
+- **已实测验证**：
+  - **Codex**（Windows + Node.js 24 + FFmpeg 9 + OpenFilm 0.2.6 实测批量渲染通过）
+  - **WorkBuddy**（实测基于真实 1080p 截图完成中文配音、字幕与局部推近放大渲染出片）
+- **兼容生态（按同一规范接入）**：任何支持读取本地文件与运行终端命令的 Agent（如 **Claude Code、Antigravity、Cursor、搭子 DuMate、Trae**，以及接入 DeepSeek 等模型的命令行 Agent）。
 
 | 接入方式 | 操作方法 |
 |---|---|

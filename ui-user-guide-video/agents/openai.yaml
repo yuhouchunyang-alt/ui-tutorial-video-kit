@@ -1,0 +1,4 @@
+interface:
+  display_name: "软件用户指导视频"
+  short_description: "将真实软件操作制作成界面可信、配音字幕同步且便于复用的短教程视频"
+  default_prompt: "使用 $ui-user-guide-video，根据我的软件界面和目标任务，制作不超过一分钟、包含配音字幕的操作教程，并交付视频和可编辑工程。"

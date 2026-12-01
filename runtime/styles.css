@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; }
+body { font-family: "Segoe UI", "Microsoft YaHei", sans-serif; color: #252525; background: #f7f8fa; }
+button, input { font: inherit; }
+button { background: none; border: 0; padding: 0; color: inherit; }
+svg { display: block; flex-shrink: 0; }
+.lucide { width: 18px; height: 18px; stroke-width: 1.5; }
+#camera { position: absolute; inset: 0; transform-origin: 0 0; }
+#ui { width: 1600px; height: 900px; transform: scale(1.2); transform-origin: 0 0; overflow: hidden; position: relative; }
+.dialog { position: absolute; z-index: 15; background: #fff; border: 1px solid #9c9c9c; border-radius: 7px; box-shadow: 0 12px 35px #0003; }
+.dialog-heading { padding: 14px 18px; display: flex; align-items: center; justify-content: space-between; font-size: 14px; }
+.dialog-heading .lucide { width: 15px; height: 15px; }
+.scrim { position: absolute; inset: 0; background: #00000016; z-index: 14; }
+.command { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; padding: 8px 12px; min-width: 68px; font-size: 12px; line-height: 18px; border-radius: 3px; }
+.command .lucide { width: 29px; height: 29px; }
+.command.selected { background: #e5eee9; }
+.focus-outline { border: 2px solid var(--accent); border-radius: 4px; box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 9%, transparent); pointer-events: none; position: absolute; z-index: 12; }
+#cursor { position: absolute; left: 0; top: 0; z-index: 50; width: 27px; height: 32px; transform-origin: 4px 4px; filter: drop-shadow(0 2px 2px #0004); }
+#cursor svg { width: 27px; height: 32px; }
+.click-ring { position: absolute; left: 0; top: 0; z-index: 49; width: 42px; height: 42px; border: 2px solid var(--accent); border-radius: 50%; background: color-mix(in srgb, var(--accent) 12%, transparent); }
+#guide { position: absolute; left: 48px; bottom: 105px; display: flex; align-items: center; gap: 13px; padding: 12px 18px 12px 12px; background: #ffffffef; border: 1px solid #d8dee6; box-shadow: 0 5px 20px #28374b13; border-radius: 13px; pointer-events: none; }
+#guide-number { width: 40px; height: 40px; display: grid; place-items: center; color: var(--accent); background: color-mix(in srgb, var(--accent) 7%, white); border-radius: 10px; font-size: 20px; }
+#guide-copy small { display: block; font-size: 13px; color: #778195; margin-bottom: 3px; }
+#guide-copy strong { font-size: 23px; font-weight: 600; }
+.check-square { width: 14px; height: 14px; border: 1px solid #9da3ac; display: inline-grid; place-items: center; background: white; color: white; font-size: 12px; }
+.check-square.on { background: var(--accent); border-color: var(--accent); }
+.check-square.on::after { content: '✓'; }
+.pill { display: inline-block; font-size: 12px; padding: 3px 10px; line-height: 17px; border-radius: 5px; background: #e7efff; color: #375cb4; white-space: nowrap; }
+.pill.yellow { background: #fff0c9; color: #917014; }
+.pill.green { background: #def3e7; color: #287d53; }
+.pill.purple { background: #eee6ff; color: #7651aa; }
+.muted { color: #8e96a5; }

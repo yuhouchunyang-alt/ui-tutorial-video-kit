@@ -61,11 +61,26 @@ flowchart LR
 
 ---
 
-## 3. 快速运行最小开源模板（Starter Template）
+## 3. 如何安装到你的 AI Agent（支持主流国内外 Agent）
+
+本项目遵循通用 **Agent Skills 规范**（`ui-user-guide-video/SKILL.md`），不绑定特定大模型或商业素材。
+
+- **前置运行环境（渲染视频必需）**：**Node.js ≥ 22.2**，以及 **FFmpeg（需同时包含 `ffmpeg` 与 `ffprobe` 并在系统 `PATH` 中）**。
+- **已实测验证**：Codex（Windows + Node.js 24 + FFmpeg 9 + OpenFilm 0.2.6 实测渲染通过）。
+- **兼容生态（按同一规范接入）**：任何支持读取本地文件与运行终端命令的 Agent（如 **Claude Code、Antigravity、Cursor、WorkBuddy、搭子 DuMate、Trae**，以及接入 DeepSeek 等模型的命令行 Agent）。
+
+| 接入方式 | 操作方法 |
+|---|---|
+| **安装为本地 Skill** | 将 `ui-user-guide-video/` 复制到你的 Agent 技能目录（如 `~/.gemini/config/skills/`、`~/.codex/skills/`、`~/.claude/skills/` 或工作区 `.agents/skills/`） |
+| **零安装直接用** | 直接把 [ui-user-guide-video/SKILL.md](ui-user-guide-video/SKILL.md) 提供给你的 AI，发一句：<br>`请读取 ui-user-guide-video/SKILL.md，根据我提供的软件界面截图和操作流程，制作 60 秒内含配音字幕的操作教程并交付可编辑工程。` |
+
+---
+
+## 4. 快速运行最小开源模板（Starter Template）
 
 为方便无版权包袱地本地试跑，`example/` 目录内置了一个 12 秒自制「反馈台账」最小可运行工程（含静音演示 [example/demo.mp4](example/demo.mp4) 与可编辑字幕 [example/assets/demo.srt](example/assets/demo.srt)）。
 
-安装 **Node.js** 和 **FFmpeg** 后，在终端运行：
+确认已安装 **Node.js ≥ 22.2** 和 **FFmpeg（含 `ffprobe`）** 后，在终端运行：
 
 ```sh
 cd example
@@ -82,7 +97,7 @@ npx -y openfilm@0.2.6 render --fps 30 --out tutorial.mp4
 
 ---
 
-## 4. 仓库目录结构
+## 5. 仓库目录结构
 
 ```text
 ui-tutorial-video-kit/
